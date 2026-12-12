@@ -5,10 +5,10 @@ other = "Posts"
 other = "Nothing here yet. Check back soon!"
 
 [intro]
-other = "Hi 👋, I'm <em>João Victor</em>, also known by many as <em>Haru02w</em>. This is where I write about what I learn and the projects I build, especially the tricky ones."
+other = "Hi 👋, I'm <em>João Victor</em>, also known as <em>Haru02w</em>, a software engineer in platform and security from São Paulo, Brazil. At QI Tech, I build security tooling, such as secret rotation for 400+ APIs. Here, I write about what I learn and the projects I build, especially the tricky ones."
 
 [introTopics]
-other = "Expect posts on games, web servers, emulators and virtual machines, compilers and programming languages, operating systems, and <em>whatever else catches my curiosity</em>."
+other = "Expect posts on security, infrastructure and homelabs, Linux and NixOS, operating systems, low-level C and Assembly, and <em>whatever else catches my curiosity</em>."
 
 [introHint]
 other = "Read a chapter, earn a star."
